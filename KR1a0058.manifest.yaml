@@ -1,0 +1,106 @@
+canonical_identifier: bkk:krp/KR1a0058/v1
+canonical_location: https://kanripo.org/bkk/KR1a0058/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周易輯聞
+  date: '2015-08-24 21:55:49.901195'
+  source:
+    repository: kanripo
+    path: KR1a0058
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- {short: WYG, label: 【四庫全書・文淵閣】}
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0058_000.yaml, hash: 'sha256:0df5015eecbe588730ad30455d8cdf97487c5f0bffbfab2a3f57ef46f7904b01'}
+  - {seq: 1, filename: KR1a0058_001.yaml, hash: 'sha256:e8c8fc725f4b20880900a367df2e28a6e1195201c6319c6c3c397794e19b7113'}
+  - {seq: 2, filename: KR1a0058_002.yaml, hash: 'sha256:46255b8ff808889f4c258b77df1b049b6e90371daf9b96309388795ca70d0404'}
+  - {seq: 3, filename: KR1a0058_003.yaml, hash: 'sha256:20e23333d56a923036dfd7b7bfcb076925b6f2a0612d806e2f5931fa0d3c6481'}
+  - {seq: 4, filename: KR1a0058_004.yaml, hash: 'sha256:2577a38c09d2e38194d62996d4948c99f89b50cd542eb71ecdaf53c979040978'}
+  - {seq: 5, filename: KR1a0058_005.yaml, hash: 'sha256:f277f1db6960062d78229dffd9e2ad678cfc9101b5ed2048c3bd068746e75770'}
+  - {seq: 6, filename: KR1a0058_006.yaml, hash: 'sha256:29e681840235d448c6d2aa8c3013ab8f78fb0680e8d54654ac1f7bea2c37b238'}
+  - {seq: 7, filename: KR1a0058_007.yaml, hash: 'sha256:dd8ea446eeb7c03d6bc823d79cc7e230e2bd22741d69632e5478478f0b19a841'}
+  - {seq: 8, filename: KR1a0058_008.yaml, hash: 'sha256:0350dabf25e73e06f7f9679c5db3a53c270567ab83872fcecdbca806da5cd502'}
+  - {seq: 9, filename: KR1a0058_009.yaml, hash: 'sha256:f6ff553cacc7b75ab6a9b5e04ed4552dad3d3b64c0662181d10cbf1ce89e335f'}
+  - {seq: 10, filename: KR1a0058_010.yaml, hash: 'sha256:ccaae57407468cc3d15d9a7cfab03a407fa5638bfe0041e9536fccf78f35437b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1a0058_000.markers.yaml, hash: 'sha256:abcabe6b8cb4db785e6193623ebdeb2db42d4f5d03e36b98e8d7bc905047ebe2'}
+  - {seq: 1, role: markers, filename: assets/KR1a0058_001.markers.yaml, hash: 'sha256:5ad6510eb369fca3f00dc83e9f3381d86f83c9572aef2b06953994e2914bd9bf'}
+  - {seq: 2, role: markers, filename: assets/KR1a0058_002.markers.yaml, hash: 'sha256:af8c152ce0cae63ddd42d0cfdb556fc647594ee6a874e716d70e65fef318db41'}
+  - {seq: 3, role: markers, filename: assets/KR1a0058_003.markers.yaml, hash: 'sha256:d13806ee1ee9034319f012cc1d61fda78d9cc88047342a8798168a3126ebfc03'}
+  - {seq: 4, role: markers, filename: assets/KR1a0058_004.markers.yaml, hash: 'sha256:5c3b191fd5a49d44824a827cc92596954acd84d6009f65db4460540ea16d8ccb'}
+  - {seq: 5, role: markers, filename: assets/KR1a0058_005.markers.yaml, hash: 'sha256:2f4430813713fe10d42940e0ac465ff36158117d63a511bac9baf881c166995e'}
+  - {seq: 6, role: markers, filename: assets/KR1a0058_006.markers.yaml, hash: 'sha256:adeebbaf29cf35586e8bc983d78dba2c1f743e451233ac06bad91d476ae91b78'}
+  - {seq: 7, role: markers, filename: assets/KR1a0058_007.markers.yaml, hash: 'sha256:ecec687f1ce41552e2271dae2105ad78c2e761b66b0be146ab3e103c17c1c53f'}
+  - {seq: 8, role: markers, filename: assets/KR1a0058_008.markers.yaml, hash: 'sha256:69dba2a41c184334f899df4683fb39be9a8b2575340666a6fbe9dbb169bd0963'}
+  - {seq: 9, role: markers, filename: assets/KR1a0058_009.markers.yaml, hash: 'sha256:2dd78082256b82586b8d6c058824cc93a98f9019569c283142cc3f05abbf2081'}
+  - {seq: 10, role: markers, filename: assets/KR1a0058_010.markers.yaml, hash: 'sha256:c547deee333e4a4bfad2c7d7af00e407b70ed33c69678ea9604fdc6f7a640069'}
+table_of_contents:
+- ref: {seq: 0, marker_id: KR1a0058_WYG_000-1a, span: [body, 0, 49]}
+  label: 御題影宋鈔周易輯聞
+  type: section
+  level: 1
+- ref: {seq: 0, marker_id: KR1a0058_WYG_000-2a, span: [body, 49, 690]}
+  label: 提要
+  type: section
+  level: 1
+- ref: {seq: 0, marker_id: KR1a0058_WYG_000-5a, span: [body, 690, 996]}
+  label: 原序
+  type: section
+  level: 1
+- ref: {seq: 0, marker_id: '', span: [body, 996, 996]}
+  label: 御題影宋鈔周易輯聞
+  type: section
+  level: 1
+- ref: {seq: 1, marker_id: KR1a0058_WYG_001-1a, span: [body, 0, 13201]}
+  label: 卷一上
+  type: section
+  level: 1
+- ref: {seq: 1, marker_id: KR1a0058_WYG_001-48a, span: [body, 13201, 30458]}
+  label: 卷一下
+  type: section
+  level: 1
+- ref: {seq: 2, marker_id: KR1a0058_WYG_002-1a, span: [body, 0, 24298]}
+  label: 卷二
+  type: section
+  level: 1
+- ref: {seq: 3, marker_id: KR1a0058_WYG_003-1a, span: [body, 0, 16287]}
+  label: 卷三
+  type: section
+  level: 1
+- ref: {seq: 4, marker_id: KR1a0058_WYG_004-1a, span: [body, 0, 24133]}
+  label: 卷四
+  type: section
+  level: 1
+- ref: {seq: 5, marker_id: KR1a0058_WYG_005-1a, span: [body, 0, 23316]}
+  label: 卷五
+  type: section
+  level: 1
+- ref: {seq: 6, marker_id: KR1a0058_WYG_006-1a, span: [body, 0, 17809]}
+  label: 卷六
+  type: section
+  level: 1
+- ref: {seq: 7, marker_id: KR1a0058_WYG_007-1a, span: [body, 0, 4]}
+  label: 易雅原序
+  type: section
+  level: 1
+- ref: {seq: 8, marker_id: KR1a0058_WYG_008-1a, span: [body, 0, 16350]}
+  label: 易雅易雅
+  type: section
+  level: 1
+- ref: {seq: 9, marker_id: KR1a0058_WYG_009-1a, span: [body, 0, 4]}
+  label: 筮宗原序
+  type: section
+  level: 1
+- ref: {seq: 10, marker_id: KR1a0058_WYG_010-1a, span: [body, 0, 14895]}
+  label: 筮宗筮宗
+  type: section
+  level: 1
+hash: sha256:1d22f4c622e481587679a2f11de9e4ee0bce4957baab5dc073dc5f419f1fb107
